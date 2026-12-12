@@ -1,0 +1,6 @@
+# robots.txt for portfolio website
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://pinku-developer.web.app/sitemap.xml
